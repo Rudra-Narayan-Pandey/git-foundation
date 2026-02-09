@@ -1,0 +1,7 @@
+Git Day 1
+---------
+- Git tracks code changes
+- GitHub hosts repositories
+- Commits are snapshots
+- Branches allow safe development
+- Main branch should stay stable
